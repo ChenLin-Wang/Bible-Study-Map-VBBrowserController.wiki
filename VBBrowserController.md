@@ -1,4 +1,4 @@
-# VBBrowserController
+### 目录
 
 - [视图 层次结构](https://github.com/ChenLin-Wang/Bible-Study-Map-VBBrowserController/wiki/文档#视图-层次结构)
 - [视图层次结构 图示](https://github.com/ChenLin-Wang/Bible-Study-Map-VBBrowserController/wiki/文档#视图层次结构-图示)
